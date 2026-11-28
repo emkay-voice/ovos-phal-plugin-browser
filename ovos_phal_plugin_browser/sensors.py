@@ -35,6 +35,9 @@ class SensorsMixin:
         return {
             BUS + "reload": self.send_sensors,
             BUS + "status": self.handle_sensors_status,
+            # the readings as they are now, for a skill that just started
+            # (ovos.phal.sensor itself is only sent when a reading changes)
+            "ovos.phal.sensor.get": self.handle_sensor_get,
             # a change to the settings, whichever way it comes: a file
             # change (updated) or a change on the bus (patch, as the control
             # panel and Home Assistant send it; ovos-config applies it first)
@@ -75,6 +78,15 @@ class SensorsMixin:
         out["states"] = dict(self.sensor_states)
         out["any_waiting"] = "waiting" in self.sensor_states.values()
         return out
+
+    def handle_sensor_get(self, message):
+        """Every reading as it is now: {"sensors": {sensor_id: {"state", "attributes"}}},
+        or just the ones asked for ({"sensor_ids": [...]})."""
+        wanted = set(message.data.get("sensor_ids") or [])
+        readings = {sid: {"state": state, "attributes": attributes}
+                    for sid, (state, attributes) in getattr(self, "sensors", {}).items()
+                    if not wanted or sid in wanted}
+        self.bus.emit(message.response({"sensors": readings}))
 
     def handle_sensors_status(self, message):
         self.bus.emit(message.response(self.sensors_status()))

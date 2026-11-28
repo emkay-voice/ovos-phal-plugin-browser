@@ -21,6 +21,7 @@ page can use it the same way.
 | `ovos.kiosk.fullscreen/keep_awake/install/status` | ovos-skill-kiosk's contract: answered on `<type>.response` (and `<type>.done` after a tap) | full screen, keeps the screen on (wake lock), offers "install as an app"; the first and last need a tap, so it shows a button and answers `needs_tap` |
 | `ovos.local_only`, `ovos.local_only.status` | ovos-skill-guardian's contract: `{enabled, stt, tts}` on `<type>.response`, `ovos.local_only.changed` when it switches | STT and TTS move into the page (whisper-browser, piper-browser), the network is refused but for the app's own site and model downloads, a shield shows on the screen. Kept in the user mycroft.conf (`local_only`) |
 | `ovos.phal.sensor`, `ovos.phal.binary_sensor` (emitted) | ovos-PHAL-sensors | sends what the browser knows: battery, network, screen on and orientation, moving or still, how the phone lies, compass, storage, memory and CPU cores |
+| `ovos.phal.sensor.get` | | answers `.response` with every reading as it is now (`sensors`: `{sensor_id: {state, attributes}}`; `sensor_ids` asks for some) – the readings themselves are only sent when they change |
 
 ## How a host uses it
 

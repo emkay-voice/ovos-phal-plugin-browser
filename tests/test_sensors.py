@@ -56,3 +56,14 @@ def test_a_patch_on_the_bus_reaches_the_page():
     with p.patched():
         p.bus.emit(Message("configuration.patch", {"config": {}}))
     assert p.posted[-1]["on"]["motion"] is True
+
+
+def test_the_readings_as_they_are_now():
+    p = Plugin({})
+    p.sensors = {"battery_percent": (80, {"unit_of_measurement": "%"}), "screen_on": (True, {})}
+    got = []
+    p.bus.on("ovos.phal.sensor.get.response", lambda m: got.append(m.data))
+    p.bus.emit(Message("ovos.phal.sensor.get"))
+    p.bus.emit(Message("ovos.phal.sensor.get", {"sensor_ids": ["screen_on"]}))
+    assert got[0]["sensors"]["battery_percent"]["state"] == 80
+    assert list(got[1]["sensors"]) == ["screen_on"]
