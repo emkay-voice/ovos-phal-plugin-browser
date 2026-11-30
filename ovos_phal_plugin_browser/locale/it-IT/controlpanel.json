@@ -21,5 +21,10 @@
  "browserdevice.state.waiting": "In attesa di un tocco sul dispositivo",
  "browserdevice.state.denied": "Non consentito nel browser",
  "browserdevice.state.absent": "Non presente in questo browser",
- "browserdevice.state.off": "Spento"
+ "browserdevice.state.off": "Spento",
+ "browserdevice.sound": "Microfono e altoparlante",
+ "browserdevice.sound.intro": "Quale microfono e altoparlante usa il dispositivo, tra quelli che il browser vede. La scelta resta nel browser del dispositivo. I nomi compaiono dopo che il microfono è stato consentito.",
+ "browserdevice.mic": "Microfono",
+ "browserdevice.speaker": "Altoparlante",
+ "browserdevice.speaker.hint": "Non tutti i browser possono scegliere l'altoparlante; allora è quello predefinito."
 }

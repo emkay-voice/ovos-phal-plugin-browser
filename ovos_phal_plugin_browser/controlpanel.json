@@ -42,6 +42,43 @@
   },
   {
    "type": "text",
+   "text": "browserdevice.sound.intro"
+  },
+  {
+   "type": "form",
+   "heading": "browserdevice.sound",
+   "query": "ovos.browser-device.sound",
+   "save": {
+    "send": "ovos.browser-device.sound.set"
+   },
+   "fields": [
+    {
+     "name": "mic",
+     "label": "browserdevice.mic",
+     "type": "select",
+     "options_from": {
+      "query": "ovos.browser-device.sound",
+      "items": "mics",
+      "value": "value",
+      "label": "label"
+     }
+    },
+    {
+     "name": "speaker",
+     "label": "browserdevice.speaker",
+     "type": "select",
+     "hint": "browserdevice.speaker.hint",
+     "options_from": {
+      "query": "ovos.browser-device.sound",
+      "items": "speakers",
+      "value": "value",
+      "label": "label"
+     }
+    }
+   ]
+  },
+  {
+   "type": "text",
    "text": "browserdevice.sensors.intro"
   },
   {

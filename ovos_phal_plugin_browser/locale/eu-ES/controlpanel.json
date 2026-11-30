@@ -21,5 +21,10 @@
  "browserdevice.state.waiting": "Gailuan sakatze baten zain",
  "browserdevice.state.denied": "Ez dago baimenduta nabigatzailean",
  "browserdevice.state.absent": "Ez dago nabigatzaile honetan",
- "browserdevice.state.off": "Itzalita"
+ "browserdevice.state.off": "Itzalita",
+ "browserdevice.sound": "Mikrofonoa eta bozgorailua",
+ "browserdevice.sound.intro": "Gailuak zein mikrofono eta bozgorailu erabiltzen dituen, nabigatzaileak ikusten dituenetatik. Aukera gailuko nabigatzailean gordetzen da. Izenak mikrofonoa baimendu ondoren agertzen dira.",
+ "browserdevice.mic": "Mikrofonoa",
+ "browserdevice.speaker": "Bozgorailua",
+ "browserdevice.speaker.hint": "Nabigatzaile guztiek ezin dute bozgorailua aukeratu; orduan gailuaren lehenetsia da."
 }

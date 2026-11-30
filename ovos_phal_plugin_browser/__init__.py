@@ -26,7 +26,8 @@ Power, factory reset and language (ovos-PHAL-plugin-system) are in
 system.py; connectivity, sensors and the camera in device.py, and the
 sensors that ask the user first (off until turned on) in sensors.py; the kiosk
 (full screen, screen on, install as an app) in kiosk.py; local only
-(nothing leaves the device) in local_only.py. Their bus messages are
+(nothing leaves the device) in local_only.py; which microphone and speaker
+in sound.py. Their bus messages are
 hardware-neutral, so another PHAL plugin can answer the same ones on other
 hardware and the skills that send them (ovos-skill-kiosk,
 ovos-skill-guardian) work there too.
@@ -46,6 +47,7 @@ from .device import DeviceMixin
 from .kiosk import KioskMixin
 from .local_only import LocalOnlyMixin
 from .sensors import SensorsMixin
+from .sound import SoundMixin
 from .system import SystemMixin
 
 try:
@@ -54,10 +56,10 @@ except ImportError:  # pragma: no cover
     JsonConfigXDG = None
 
 
-class BrowserPHAL(SystemMixin, DeviceMixin, SensorsMixin, KioskMixin, LocalOnlyMixin, PHALPlugin):
+class BrowserPHAL(SystemMixin, DeviceMixin, SensorsMixin, KioskMixin, LocalOnlyMixin, SoundMixin, PHALPlugin):
     """PHAL for a browser tab: volume, location, power, connectivity,
     sensors and camera, each with the bus contract of the plugin a device
-    uses for it; plus kiosk and local only."""
+    uses for it; plus kiosk, local only, and the microphone and speaker."""
 
     def __init__(self, bus=None, config=None, post=None, reload_speech=None):
         """
@@ -104,6 +106,7 @@ class BrowserPHAL(SystemMixin, DeviceMixin, SensorsMixin, KioskMixin, LocalOnlyM
             **self._sensors_handlers(),
             **self._kiosk_handlers(),
             **self._local_only_handlers(),
+            **self._sound_handlers(),
         }
 
     # --- the "mixer" ----------------------------------------------------

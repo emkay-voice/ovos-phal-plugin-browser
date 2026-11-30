@@ -21,5 +21,10 @@
  "browserdevice.state.waiting": "Venter på et tryk på enheden",
  "browserdevice.state.denied": "Ikke tilladt i browseren",
  "browserdevice.state.absent": "Findes ikke i denne browser",
- "browserdevice.state.off": "Fra"
+ "browserdevice.state.off": "Fra",
+ "browserdevice.sound": "Mikrofon og højttaler",
+ "browserdevice.sound.intro": "Hvilken mikrofon og højttaler enheden bruger, blandt dem browseren ser. Valget gemmes i browseren på enheden. Navnene vises, når mikrofonen er tilladt dér.",
+ "browserdevice.mic": "Mikrofon",
+ "browserdevice.speaker": "Højttaler",
+ "browserdevice.speaker.hint": "Ikke alle browsere kan vælge højttaler; så er det enhedens standard."
 }

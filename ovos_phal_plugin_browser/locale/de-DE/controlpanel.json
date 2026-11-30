@@ -21,5 +21,10 @@
  "browserdevice.state.waiting": "Wartet auf ein Tippen am Gerät",
  "browserdevice.state.denied": "Im Browser nicht erlaubt",
  "browserdevice.state.absent": "In diesem Browser nicht vorhanden",
- "browserdevice.state.off": "Aus"
+ "browserdevice.state.off": "Aus",
+ "browserdevice.sound": "Mikrofon und Lautsprecher",
+ "browserdevice.sound.intro": "Welches Mikrofon und welchen Lautsprecher das Gerät nutzt, von denen, die der Browser sieht. Die Wahl wird im Browser auf dem Gerät gespeichert. Die Namen erscheinen, sobald das Mikrofon dort erlaubt wurde.",
+ "browserdevice.mic": "Mikrofon",
+ "browserdevice.speaker": "Lautsprecher",
+ "browserdevice.speaker.hint": "Nicht jeder Browser kann den Lautsprecher wählen; dann ist es der Standard des Geräts."
 }
