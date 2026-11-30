@@ -21,5 +21,10 @@
  "browserdevice.state.waiting": "Waiting for a tap on the device",
  "browserdevice.state.denied": "Not allowed in the browser",
  "browserdevice.state.absent": "Not in this browser",
- "browserdevice.state.off": "Off"
+ "browserdevice.state.off": "Off",
+ "browserdevice.sound": "Microphone and speaker",
+ "browserdevice.sound.intro": "Which microphone and speaker the device uses, of those the browser sees. The choice is kept in the browser on the device. The names show once the microphone has been allowed there.",
+ "browserdevice.mic": "Microphone",
+ "browserdevice.speaker": "Speaker",
+ "browserdevice.speaker.hint": "Not every browser can choose the speaker; then it is the device's default."
 }

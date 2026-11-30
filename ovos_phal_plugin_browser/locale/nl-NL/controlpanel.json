@@ -21,5 +21,10 @@
  "browserdevice.state.waiting": "Wacht op een tik op het apparaat",
  "browserdevice.state.denied": "Niet toegestaan in de browser",
  "browserdevice.state.absent": "Niet in deze browser",
- "browserdevice.state.off": "Uit"
+ "browserdevice.state.off": "Uit",
+ "browserdevice.sound": "Microfoon en luidspreker",
+ "browserdevice.sound.intro": "Welke microfoon en luidspreker het apparaat gebruikt, van de apparaten die de browser ziet. De keuze wordt in de browser op het apparaat bewaard. De namen verschijnen zodra de microfoon daar is toegestaan.",
+ "browserdevice.mic": "Microfoon",
+ "browserdevice.speaker": "Luidspreker",
+ "browserdevice.speaker.hint": "Niet elke browser kan de luidspreker kiezen; dan is het de standaard van het apparaat."
 }

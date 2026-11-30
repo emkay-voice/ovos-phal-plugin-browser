@@ -21,5 +21,10 @@
  "browserdevice.state.waiting": "Esperant un toc al dispositiu",
  "browserdevice.state.denied": "No permès al navegador",
  "browserdevice.state.absent": "No és en aquest navegador",
- "browserdevice.state.off": "Apagat"
+ "browserdevice.state.off": "Apagat",
+ "browserdevice.sound": "Micròfon i altaveu",
+ "browserdevice.sound.intro": "Quin micròfon i altaveu fa servir el dispositiu, dels que veu el navegador. L'elecció es guarda al navegador del dispositiu. Els noms apareixen quan s'ha permès el micròfon.",
+ "browserdevice.mic": "Micròfon",
+ "browserdevice.speaker": "Altaveu",
+ "browserdevice.speaker.hint": "No tots els navegadors poden triar l'altaveu; aleshores és el predeterminat."
 }

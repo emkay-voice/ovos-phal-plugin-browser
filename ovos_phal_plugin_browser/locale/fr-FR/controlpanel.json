@@ -21,5 +21,10 @@
  "browserdevice.state.waiting": "Attend un toucher sur l’appareil",
  "browserdevice.state.denied": "Refusé dans le navigateur",
  "browserdevice.state.absent": "Absent de ce navigateur",
- "browserdevice.state.off": "Désactivé"
+ "browserdevice.state.off": "Désactivé",
+ "browserdevice.sound": "Microphone et haut-parleur",
+ "browserdevice.sound.intro": "Le microphone et le haut-parleur qu'utilise l'appareil, parmi ceux que voit le navigateur. Le choix est gardé dans le navigateur de l'appareil. Les noms apparaissent une fois le microphone autorisé.",
+ "browserdevice.mic": "Microphone",
+ "browserdevice.speaker": "Haut-parleur",
+ "browserdevice.speaker.hint": "Tous les navigateurs ne peuvent pas choisir le haut-parleur ; c'est alors celui par défaut."
 }
