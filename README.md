@@ -22,6 +22,7 @@ page can use it the same way.
 | `ovos.local_only`, `ovos.local_only.status` | ovos-skill-guardian's contract: `{enabled, stt, tts}` on `<type>.response`, `ovos.local_only.changed` when it switches | STT and TTS move into the page (whisper-browser, piper-browser), the network is refused but for the app's own site and model downloads, a shield shows on the screen. Kept in the user mycroft.conf (`local_only`) |
 | `ovos.phal.sensor`, `ovos.phal.binary_sensor` (emitted) | ovos-PHAL-sensors | sends what the browser knows: battery, network, screen on and orientation, moving or still, how the phone lies, compass, storage, memory and CPU cores |
 | `ovos.sound.devices`, `ovos.sound.devices.set` (and the control panel's `ovos.browser-device.sound`, `.sound.set`) | a hardware-neutral contract: `{mics, speakers}` as `{value, label}` with `""` the device's default first, `{mic, speaker, can_choose_speaker}` on `<type>.response` | lists what the browser sees (`enumerateDevices`) and uses the choice for the listener and the wake word (`getUserMedia`) and for sound (`setSinkId`); kept in the browser on the device. The control panel's *Browser device* page shows and sets it, also from another device |
+| `ovos.attention`, `ovos.attention.clear`, `ovos.attention.status` (and `ovos.attention.action` emitted) | a hardware-neutral contract: a skill needs the user now (`{id, title?, text, actions?: [{id, label}], sticky?}`), answered `{shown: "screen" \| "notification" \| "badge" \| "none", needs_tap?}` on `<type>.response` | nothing extra when the page is in front; when it is hidden, a system notification with the actions as buttons (from the service worker, which brings the window to the front when it is tapped), the app's badge and a blinking title. The browser asks for notifications only after a tap, so the first time it shows a button for it and answers `needs_tap` |
 | `ovos.phal.sensor.get` | | answers `.response` with every reading as it is now (`sensors`: `{sensor_id: {state, attributes}}`; `sensor_ids` asks for some) – the readings themselves are only sent when they change |
 
 ## How a host uses it
@@ -39,7 +40,8 @@ plugin = BrowserPHAL(bus=bus, config=config, post=send_to_page,
 false}`, or `{"request": "location" | "camera_check" | "camera_open" |
 "camera_close" | "picture" | "reload" | "off" | "forget_welcome"}`,
 `{"request": "kiosk", "message": {type, data}}` (the page answers on the bus)
-or `{"request": "local_only", "enabled": bool}` (show or hide the shield).
+`{"request": "local_only", "enabled": bool}` (show or hide the shield),
+or `{"request": "sound" | "attention", "message": {type, data}}` (the page answers on the bus).
 `reload_speech()` is called after local only changed the STT/TTS modules. The page
 answers through the plugin's methods: `on_position(lat, lon, error)`,
 `on_picture(id, jpeg_b64, error)` and `on_page_event(event, data)` for
