@@ -116,6 +116,47 @@
      "hint": "browserdevice.s.motion.hint",
      "type": "checkbox",
      "default": false
+    },
+    {
+     "name": "camera_presence",
+     "label": "browserdevice.s.camera_presence",
+     "hint": "browserdevice.s.camera_presence.hint",
+     "type": "checkbox",
+     "default": false
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "browserdevice.cp",
+   "save": {
+    "config": "PHAL.ovos-phal-plugin-browser.camera_presence",
+    "reload": "ovos.browser-device.reload"
+   },
+   "fields": [
+    {
+     "name": "sleep_after",
+     "label": "browserdevice.cp.sleep_after",
+     "hint": "browserdevice.cp.sleep_after.hint",
+     "type": "slider",
+     "min": 0,
+     "max": 30,
+     "step": 1,
+     "default": 2
+    },
+    {
+     "name": "sleep_in_dark",
+     "label": "browserdevice.cp.sleep_in_dark",
+     "hint": "browserdevice.cp.sleep_in_dark.hint",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "look_to_talk",
+     "label": "browserdevice.cp.look_to_talk",
+     "hint": "browserdevice.cp.look_to_talk.hint",
+     "type": "checkbox",
+     "default": true
     }
    ]
   },
@@ -224,6 +265,31 @@
      "label": "browserdevice.s.motion",
      "text": "browserdevice.state.off",
      "when": "motion_off"
+    },
+    {
+     "label": "browserdevice.s.camera_presence",
+     "text": "browserdevice.state.on",
+     "when": "camera_presence_on"
+    },
+    {
+     "label": "browserdevice.s.camera_presence",
+     "text": "browserdevice.state.waiting",
+     "when": "camera_presence_waiting"
+    },
+    {
+     "label": "browserdevice.s.camera_presence",
+     "text": "browserdevice.state.denied",
+     "when": "camera_presence_denied"
+    },
+    {
+     "label": "browserdevice.s.camera_presence",
+     "text": "browserdevice.state.absent",
+     "when": "camera_presence_absent"
+    },
+    {
+     "label": "browserdevice.s.camera_presence",
+     "text": "browserdevice.state.off",
+     "when": "camera_presence_off"
     },
     {
      "text": "browserdevice.sensors.tap",

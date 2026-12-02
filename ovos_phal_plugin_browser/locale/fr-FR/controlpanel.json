@@ -26,5 +26,14 @@
  "browserdevice.sound.intro": "Le microphone et le haut-parleur qu'utilise l'appareil, parmi ceux que voit le navigateur. Le choix est gardé dans le navigateur de l'appareil. Les noms apparaissent une fois le microphone autorisé.",
  "browserdevice.mic": "Microphone",
  "browserdevice.speaker": "Haut-parleur",
- "browserdevice.speaker.hint": "Tous les navigateurs ne peuvent pas choisir le haut-parleur ; c'est alors celui par défaut."
+ "browserdevice.speaker.hint": "Tous les navigateurs ne peuvent pas choisir le haut-parleur ; c'est alors celui par défaut.",
+ "browserdevice.s.camera_presence": "Caméra : si quelqu'un est là",
+ "browserdevice.s.camera_presence.hint": "Si quelqu'un est là et regarde l'écran, d'après une minuscule image en basse résolution. Rien ne quitte l'appareil et aucune image n'est gardée. Le navigateur demande la caméra.",
+ "browserdevice.cp": "Quand la caméra voit quelqu'un",
+ "browserdevice.cp.sleep_after": "L'écran se met en veille après (minutes sans visage)",
+ "browserdevice.cp.sleep_after.hint": "0 = jamais. Un toucher, un visage, le mot d'activation ou l'assistant qui parle le réveille.",
+ "browserdevice.cp.sleep_in_dark": "Veille quand la pièce est sombre",
+ "browserdevice.cp.sleep_in_dark.hint": "Après une demi-minute d'obscurité.",
+ "browserdevice.cp.look_to_talk": "Regarder et parler",
+ "browserdevice.cp.look_to_talk.hint": "Qui vient regarder l'écran droit dans les yeux est écouté sans mot d'activation, une fois par visite."
 }

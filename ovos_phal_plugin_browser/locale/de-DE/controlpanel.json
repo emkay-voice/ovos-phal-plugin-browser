@@ -26,5 +26,14 @@
  "browserdevice.sound.intro": "Welches Mikrofon und welchen Lautsprecher das Gerät nutzt, von denen, die der Browser sieht. Die Wahl wird im Browser auf dem Gerät gespeichert. Die Namen erscheinen, sobald das Mikrofon dort erlaubt wurde.",
  "browserdevice.mic": "Mikrofon",
  "browserdevice.speaker": "Lautsprecher",
- "browserdevice.speaker.hint": "Nicht jeder Browser kann den Lautsprecher wählen; dann ist es der Standard des Geräts."
+ "browserdevice.speaker.hint": "Nicht jeder Browser kann den Lautsprecher wählen; dann ist es der Standard des Geräts.",
+ "browserdevice.s.camera_presence": "Kamera: ob jemand da ist",
+ "browserdevice.s.camera_presence.hint": "Ob jemand da ist und auf den Bildschirm schaut, aus einem winzigen Bild in niedriger Auflösung. Nichts verlässt das Gerät, kein Bild wird gespeichert. Der Browser fragt nach der Kamera.",
+ "browserdevice.cp": "Wenn die Kamera jemanden sieht",
+ "browserdevice.cp.sleep_after": "Bildschirm ruht nach (Minuten ohne Gesicht)",
+ "browserdevice.cp.sleep_after.hint": "0 = nie. Ein Tippen, ein Gesicht, das Aktivierungswort oder die Stimme des Assistenten weckt ihn.",
+ "browserdevice.cp.sleep_in_dark": "Ruhen, wenn der Raum dunkel ist",
+ "browserdevice.cp.sleep_in_dark.hint": "Nach einer halben Minute Dunkelheit.",
+ "browserdevice.cp.look_to_talk": "Anschauen und sprechen",
+ "browserdevice.cp.look_to_talk.hint": "Wer kommt und direkt auf den Bildschirm schaut, wird ohne Aktivierungswort gehört – einmal pro Besuch."
 }

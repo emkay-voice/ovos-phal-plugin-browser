@@ -26,5 +26,14 @@
  "browserdevice.sound.intro": "Quin micròfon i altaveu fa servir el dispositiu, dels que veu el navegador. L'elecció es guarda al navegador del dispositiu. Els noms apareixen quan s'ha permès el micròfon.",
  "browserdevice.mic": "Micròfon",
  "browserdevice.speaker": "Altaveu",
- "browserdevice.speaker.hint": "No tots els navegadors poden triar l'altaveu; aleshores és el predeterminat."
+ "browserdevice.speaker.hint": "No tots els navegadors poden triar l'altaveu; aleshores és el predeterminat.",
+ "browserdevice.s.camera_presence": "Càmera: si hi ha algú",
+ "browserdevice.s.camera_presence.hint": "Si hi ha algú i mira la pantalla, a partir d'una imatge diminuta de baixa resolució. Res no surt del dispositiu i no es desa cap imatge. El navegador demana la càmera.",
+ "browserdevice.cp": "Quan la càmera veu algú",
+ "browserdevice.cp.sleep_after": "La pantalla reposa després de (minuts sense una cara)",
+ "browserdevice.cp.sleep_after.hint": "0 = mai. Un toc, una cara, la paraula d'activació o que l'assistent parli la desperta.",
+ "browserdevice.cp.sleep_in_dark": "Reposar quan l'habitació és fosca",
+ "browserdevice.cp.sleep_in_dark.hint": "Després de mig minut de foscor.",
+ "browserdevice.cp.look_to_talk": "Mira i parla",
+ "browserdevice.cp.look_to_talk.hint": "Qui arriba i mira directament la pantalla és escoltat sense paraula d'activació, un cop per visita."
 }

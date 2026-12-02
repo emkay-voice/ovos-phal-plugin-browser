@@ -4,7 +4,7 @@ from ovos_bus_client.message import Message
 from ovos_utils.fakebus import FakeBus
 
 from ovos_phal_plugin_browser import sensors
-from ovos_phal_plugin_browser.sensors import SENSORS, SensorsMixin
+from ovos_phal_plugin_browser.sensors import CAMERA_PRESENCE, SENSORS, SensorsMixin
 
 
 class Plugin(SensorsMixin):
@@ -25,7 +25,8 @@ class Plugin(SensorsMixin):
 
 def test_off_until_turned_on():
     p = Plugin({})
-    assert p.posted == [{"request": "sensors", "on": {name: False for name in SENSORS}}]
+    assert p.posted == [{"request": "sensors", "on": {name: False for name in SENSORS},
+                         "camera_presence": CAMERA_PRESENCE}]
 
 
 def test_turned_on_in_the_config_reaches_the_page():
@@ -67,3 +68,22 @@ def test_the_readings_as_they_are_now():
     p.bus.emit(Message("ovos.phal.sensor.get", {"sensor_ids": ["screen_on"]}))
     assert got[0]["sensors"]["battery_percent"]["state"] == 80
     assert list(got[1]["sensors"]) == ["screen_on"]
+
+
+def test_camera_presence_settings_reach_the_page():
+    p = Plugin({"sensors": {"camera_presence": True}})
+    assert p.posted[-1]["on"]["camera_presence"] is True
+    p.conf = {"sensors": {"camera_presence": True},
+              "camera_presence": {"sleep_after": "5", "look_to_talk": False}}
+    with p.patched():
+        p.bus.emit(Message("configuration.updated"))
+    assert p.posted[-1]["camera_presence"] == {"sleep_after": 5.0, "sleep_in_dark": True,
+                                               "look_to_talk": False}
+    with p.patched():
+        p.bus.emit(Message("configuration.updated"))    # unchanged: not sent again
+    assert len(p.posted) == 2
+
+
+def test_camera_presence_nonsense_falls_back():
+    p = Plugin({"camera_presence": {"sleep_after": "soon"}})
+    assert p.posted[-1]["camera_presence"]["sleep_after"] == CAMERA_PRESENCE["sleep_after"]

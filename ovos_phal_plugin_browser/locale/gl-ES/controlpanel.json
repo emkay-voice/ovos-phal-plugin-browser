@@ -26,5 +26,14 @@
  "browserdevice.sound.intro": "Que micrófono e altofalante usa o dispositivo, dos que ve o navegador. A elección gárdase no navegador do dispositivo. Os nomes aparecen cando se permitiu o micrófono.",
  "browserdevice.mic": "Micrófono",
  "browserdevice.speaker": "Altofalante",
- "browserdevice.speaker.hint": "Non todos os navegadores poden escoller o altofalante; entón é o predeterminado."
+ "browserdevice.speaker.hint": "Non todos os navegadores poden escoller o altofalante; entón é o predeterminado.",
+ "browserdevice.s.camera_presence": "Cámara: se hai alguén",
+ "browserdevice.s.camera_presence.hint": "Se hai alguén e mira a pantalla, a partir dunha imaxe diminuta de baixa resolución. Nada sae do dispositivo e non se garda ningunha imaxe. O navegador pide a cámara.",
+ "browserdevice.cp": "Cando a cámara ve a alguén",
+ "browserdevice.cp.sleep_after": "A pantalla repousa tras (minutos sen unha cara)",
+ "browserdevice.cp.sleep_after.hint": "0 = nunca. Un toque, unha cara, a palabra de activación ou que fale o asistente espértaa.",
+ "browserdevice.cp.sleep_in_dark": "Repousar cando o cuarto está escuro",
+ "browserdevice.cp.sleep_in_dark.hint": "Tras medio minuto de escuridade.",
+ "browserdevice.cp.look_to_talk": "Mira e fala",
+ "browserdevice.cp.look_to_talk.hint": "Quen chega e mira directamente á pantalla é escoitado sen palabra de activación, unha vez por visita."
 }
