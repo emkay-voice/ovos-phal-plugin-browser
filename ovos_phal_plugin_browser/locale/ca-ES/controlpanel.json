@@ -35,5 +35,10 @@
  "browserdevice.cp.sleep_in_dark": "Reposar quan l'habitació és fosca",
  "browserdevice.cp.sleep_in_dark.hint": "Després de mig minut de foscor.",
  "browserdevice.cp.look_to_talk": "Mira i parla",
- "browserdevice.cp.look_to_talk.hint": "Qui arriba i mira directament la pantalla és escoltat sense paraula d'activació, un cop per visita."
+ "browserdevice.cp.look_to_talk.hint": "Qui arriba i mira directament la pantalla és escoltat sense paraula d'activació, un cop per visita.",
+ "browserdevice.s.midi": "Teclats MIDI",
+ "browserdevice.s.midi.hint": "Un teclat o instrument connectat per USB o Bluetooth: el que toques arriba a OVOS (el professor de música sent exactament quines tecles). El navegador pregunta primer; no a Safari.",
+ "browserdevice.midi": "MIDI",
+ "browserdevice.midi.thru": "Fes-ho sonar al dispositiu",
+ "browserdevice.midi.thru.hint": "El que toques al teclat també sona al dispositiu, per a un teclat sense so propi."
 }

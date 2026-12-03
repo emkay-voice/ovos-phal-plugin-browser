@@ -35,5 +35,10 @@
  "browserdevice.cp.sleep_in_dark": "Lokartu gela ilun dagoenean",
  "browserdevice.cp.sleep_in_dark.hint": "Minutu erdiko iluntasunaren ondoren.",
  "browserdevice.cp.look_to_talk": "Begiratu eta hitz egin",
- "browserdevice.cp.look_to_talk.hint": "Etorri eta pantailari zuzenean begiratzen dionari esnatze-hitzik gabe entzuten zaio, bisita bakoitzeko behin."
+ "browserdevice.cp.look_to_talk.hint": "Etorri eta pantailari zuzenean begiratzen dionari esnatze-hitzik gabe entzuten zaio, bisita bakoitzeko behin.",
+ "browserdevice.s.midi": "MIDI teklatuak",
+ "browserdevice.s.midi.hint": "USB edo Bluetooth bidez konektatutako teklatu edo instrumentua: jotzen duzuna OVOSera doa (musika irakasleak zehazki zein tekla entzuten du). Nabigatzaileak lehenengo galdetzen du; ez Safarin.",
+ "browserdevice.midi": "MIDI",
+ "browserdevice.midi.thru": "Jo gailuan",
+ "browserdevice.midi.thru.hint": "Teklatuan jotzen duzuna gailutik ere entzuten da, soinu propiorik gabeko teklatu baterako."
 }

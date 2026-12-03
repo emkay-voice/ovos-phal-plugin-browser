@@ -35,5 +35,10 @@
  "browserdevice.cp.sleep_in_dark": "Gå i dvale, når der er mørkt i rummet",
  "browserdevice.cp.sleep_in_dark.hint": "Efter et halvt minuts mørke.",
  "browserdevice.cp.look_to_talk": "Kig og tal",
- "browserdevice.cp.look_to_talk.hint": "Den, der kommer og kigger direkte på skærmen, bliver lyttet til uden wake word – én gang pr. besøg."
+ "browserdevice.cp.look_to_talk.hint": "Den, der kommer og kigger direkte på skærmen, bliver lyttet til uden wake word – én gang pr. besøg.",
+ "browserdevice.s.midi": "MIDI-keyboards",
+ "browserdevice.s.midi.hint": "Et keyboard eller instrument sat i med USB eller Bluetooth: det du spiller, går til OVOS (musiklæreren hører præcis hvilke tangenter). Browseren spørger først; ikke i Safari.",
+ "browserdevice.midi": "MIDI",
+ "browserdevice.midi.thru": "Spil det på enheden",
+ "browserdevice.midi.thru.hint": "Det du spiller på keyboardet, lyder også fra enheden - til et keyboard uden egen lyd."
 }

@@ -35,5 +35,10 @@
  "browserdevice.cp.sleep_in_dark": "Repousar quando a sala está escura",
  "browserdevice.cp.sleep_in_dark.hint": "Após meio minuto de escuridão.",
  "browserdevice.cp.look_to_talk": "Olhe e fale",
- "browserdevice.cp.look_to_talk.hint": "Quem chega e olha diretamente para o ecrã é ouvido sem palavra de ativação, uma vez por visita."
+ "browserdevice.cp.look_to_talk.hint": "Quem chega e olha diretamente para o ecrã é ouvido sem palavra de ativação, uma vez por visita.",
+ "browserdevice.s.midi": "Teclados MIDI",
+ "browserdevice.s.midi.hint": "Um teclado ou instrumento ligado por USB ou Bluetooth: o que tocas vai para o OVOS (o professor de música ouve exatamente que teclas). O navegador pergunta primeiro; não no Safari.",
+ "browserdevice.midi": "MIDI",
+ "browserdevice.midi.thru": "Tocar no dispositivo",
+ "browserdevice.midi.thru.hint": "O que tocas no teclado também soa no dispositivo, para um teclado sem som próprio."
 }

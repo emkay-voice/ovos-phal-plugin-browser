@@ -35,5 +35,10 @@
  "browserdevice.cp.sleep_in_dark": "Sluimeren als het donker is in de kamer",
  "browserdevice.cp.sleep_in_dark.hint": "Na een halve minuut donker.",
  "browserdevice.cp.look_to_talk": "Kijk en praat",
- "browserdevice.cp.look_to_talk.hint": "Wie komt en recht naar het scherm kijkt, wordt gehoord zonder wekwoord – één keer per bezoek."
+ "browserdevice.cp.look_to_talk.hint": "Wie komt en recht naar het scherm kijkt, wordt gehoord zonder wekwoord – één keer per bezoek.",
+ "browserdevice.s.midi": "MIDI-keyboards",
+ "browserdevice.s.midi.hint": "Een keyboard of instrument aangesloten via USB of Bluetooth: wat je speelt gaat naar OVOS (de muziekleraar hoort precies welke toetsen). De browser vraagt het eerst; niet in Safari.",
+ "browserdevice.midi": "MIDI",
+ "browserdevice.midi.thru": "Op het apparaat laten klinken",
+ "browserdevice.midi.thru.hint": "Wat je op het keyboard speelt, klinkt ook uit het apparaat - voor een keyboard zonder eigen geluid."
 }

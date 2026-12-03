@@ -35,5 +35,10 @@
  "browserdevice.cp.sleep_in_dark": "Doze when the room is dark",
  "browserdevice.cp.sleep_in_dark.hint": "After half a minute of darkness.",
  "browserdevice.cp.look_to_talk": "Look and talk",
- "browserdevice.cp.look_to_talk.hint": "Someone who comes and looks straight at the screen gets it listening, no wake word needed – once a visit."
+ "browserdevice.cp.look_to_talk.hint": "Someone who comes and looks straight at the screen gets it listening, no wake word needed – once a visit.",
+ "browserdevice.s.midi": "MIDI keyboards",
+ "browserdevice.s.midi.hint": "A keyboard or instrument plugged in by USB or Bluetooth: what you play goes to OVOS (the music teacher hears exactly which keys). The browser asks first; not in Safari.",
+ "browserdevice.midi": "MIDI",
+ "browserdevice.midi.thru": "Play it on the device",
+ "browserdevice.midi.thru.hint": "What you play on the keyboard also sounds from the device - for a keyboard without its own sound."
 }

@@ -75,6 +75,7 @@ has a switch for each):
 | `mic_level` | `microphone_level` (dBFS, every 5 s) | yes, for the microphone |
 | `motion` | `acceleration_magnitude`, `rotation_magnitude`, `magnetic_field_magnitude` | on iOS (and there also for moving/still, position and compass) |
 | `camera_presence` | `camera_person`, `camera_looking`, `camera_light` (binary sensors) | yes, for the camera |
+| `midi` | `midi_inputs` (how many keyboards; their names in `ports`), and every key as `ovos.midi.input` (below) | yes, for MIDI |
 
 Off means off: the page never touches a sensor that is off, so the browser never asks.
 Turned on, the browser asks on the device. A browser only asks after a tap, so a sensor
@@ -104,6 +105,26 @@ page has a section for it) and sent to the page with the sensors:
 `{"request": "sensors", "on": {...}, "camera_presence": {"sleep_after": 2,
 "sleep_in_dark": true, "look_to_talk": true}}`. Movement alone (a TV, a
 curtain, the cat) keeps nothing awake; it only makes the page look for a face.
+
+### MIDI keyboards
+
+On a device, ovos-phal-plugin-midi reads keyboards plugged into it with
+python-rtmidi and puts what is played on the bus as `ovos.midi.input`
+(`port`, `type`, `channel`, `note`, `velocity`, `control`, `value`, `program`,
+`pitch` - mido's names). In a browser python-rtmidi can't run, so with the
+`midi` sensor on, the page reads the keyboards with Web MIDI and this plugin
+sends the very same messages - a skill that follows a keyboard (the music
+teacher, the jam band) works the same in both. Web MIDI is in Chrome, Edge,
+Opera and desktop Firefox, not in Safari; the browser asks before a page may
+use it.
+
+`midi_thru` (`PHAL.ovos-phal-plugin-browser.midi_thru`, off by default) also
+plays what you play on the device's own synth (`ovos.midi.events` to
+ovos-phal-plugin-midi), for a keyboard with no sound of its own.
+
+To try it without a keyboard: a virtual one on the computer, e.g. VMPK
+(Virtual MIDI Piano Keyboard), shows up as a MIDI port that the browser sees
+like a real keyboard.
 
 ## License
 

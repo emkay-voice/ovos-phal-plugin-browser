@@ -35,5 +35,10 @@
  "browserdevice.cp.sleep_in_dark": "Ruhen, wenn der Raum dunkel ist",
  "browserdevice.cp.sleep_in_dark.hint": "Nach einer halben Minute Dunkelheit.",
  "browserdevice.cp.look_to_talk": "Anschauen und sprechen",
- "browserdevice.cp.look_to_talk.hint": "Wer kommt und direkt auf den Bildschirm schaut, wird ohne Aktivierungswort gehört – einmal pro Besuch."
+ "browserdevice.cp.look_to_talk.hint": "Wer kommt und direkt auf den Bildschirm schaut, wird ohne Aktivierungswort gehört – einmal pro Besuch.",
+ "browserdevice.s.midi": "MIDI-Keyboards",
+ "browserdevice.s.midi.hint": "Ein per USB oder Bluetooth angeschlossenes Keyboard oder Instrument: was du spielst, geht an OVOS (der Musiklehrer hört genau, welche Tasten). Der Browser fragt zuerst; nicht in Safari.",
+ "browserdevice.midi": "MIDI",
+ "browserdevice.midi.thru": "Auf dem Gerät spielen",
+ "browserdevice.midi.thru.hint": "Was du auf dem Keyboard spielst, klingt auch aus dem Gerät - für ein Keyboard ohne eigenen Klang."
 }

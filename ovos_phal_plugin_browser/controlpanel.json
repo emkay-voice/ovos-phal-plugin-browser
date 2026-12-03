@@ -123,6 +123,29 @@
      "hint": "browserdevice.s.camera_presence.hint",
      "type": "checkbox",
      "default": false
+    },
+    {
+     "name": "midi",
+     "label": "browserdevice.s.midi",
+     "hint": "browserdevice.s.midi.hint",
+     "type": "checkbox",
+     "default": false
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "browserdevice.midi",
+   "save": {
+    "config": "PHAL.ovos-phal-plugin-browser"
+   },
+   "fields": [
+    {
+     "name": "midi_thru",
+     "label": "browserdevice.midi.thru",
+     "hint": "browserdevice.midi.thru.hint",
+     "type": "checkbox",
+     "default": false
     }
    ]
   },
@@ -294,6 +317,31 @@
     {
      "text": "browserdevice.sensors.tap",
      "when": "any_waiting"
+    },
+    {
+     "label": "browserdevice.s.midi",
+     "text": "browserdevice.state.on",
+     "when": "midi_on"
+    },
+    {
+     "label": "browserdevice.s.midi",
+     "text": "browserdevice.state.waiting",
+     "when": "midi_waiting"
+    },
+    {
+     "label": "browserdevice.s.midi",
+     "text": "browserdevice.state.denied",
+     "when": "midi_denied"
+    },
+    {
+     "label": "browserdevice.s.midi",
+     "text": "browserdevice.state.absent",
+     "when": "midi_absent"
+    },
+    {
+     "label": "browserdevice.s.midi",
+     "text": "browserdevice.state.off",
+     "when": "midi_off"
     }
    ]
   }

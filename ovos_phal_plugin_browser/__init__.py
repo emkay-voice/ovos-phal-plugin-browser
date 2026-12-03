@@ -27,7 +27,7 @@ system.py; connectivity, sensors and the camera in device.py, and the
 sensors that ask the user first (off until turned on) in sensors.py; the kiosk
 (full screen, screen on, install as an app) in kiosk.py; local only
 (nothing leaves the device) in local_only.py; which microphone and speaker
-in sound.py; getting the user's attention when the page is hidden (a
+in sound.py; MIDI keyboards (Web MIDI, onto the bus as ovos.midi.input) in midi.py; getting the user's attention when the page is hidden (a
 notification, the app's badge) in attention.py. Their bus messages are
 hardware-neutral, so another PHAL plugin can answer the same ones on other
 hardware and the skills that send them (ovos-skill-kiosk,
@@ -48,6 +48,7 @@ from .attention import AttentionMixin
 from .device import DeviceMixin
 from .kiosk import KioskMixin
 from .local_only import LocalOnlyMixin
+from .midi import MidiMixin
 from .sensors import SensorsMixin
 from .sound import SoundMixin
 from .system import SystemMixin
@@ -59,7 +60,7 @@ except ImportError:  # pragma: no cover
 
 
 class BrowserPHAL(SystemMixin, DeviceMixin, SensorsMixin, KioskMixin, LocalOnlyMixin, SoundMixin,
-                 AttentionMixin, PHALPlugin):
+                 AttentionMixin, MidiMixin, PHALPlugin):
     """PHAL for a browser tab: volume, location, power, connectivity,
     sensors and camera, each with the bus contract of the plugin a device
     uses for it; plus kiosk, local only, the microphone and speaker, and

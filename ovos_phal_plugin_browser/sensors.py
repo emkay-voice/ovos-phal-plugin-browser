@@ -18,6 +18,8 @@ unless turned on in ``PHAL.ovos-phal-plugin-browser.sensors``:
   behaves is ``PHAL.ovos-phal-plugin-browser.camera_presence``:
   ``sleep_after`` (minutes without a face, 0 never), ``sleep_in_dark`` and
   ``look_to_talk``. Nothing leaves the device.
+- ``midi``: MIDI keyboards plugged into the device (Web MIDI), on the bus as
+  ``ovos.midi.input`` (midi.py)
 
 Off means off: the page never touches a sensor that is off, so the browser
 never asks for it. Turned on, the page opens it, and the browser asks on the
@@ -31,7 +33,7 @@ panel's page asks for them with ``ovos.browser-device.status``.
 """
 from ovos_config import Configuration
 
-SENSORS = ("position", "presence", "mic_level", "motion", "camera_presence")
+SENSORS = ("position", "presence", "mic_level", "motion", "camera_presence", "midi")
 #: how the camera presence behaves, unless the settings say otherwise
 CAMERA_PRESENCE = {"sleep_after": 2, "sleep_in_dark": True, "look_to_talk": True}
 STATES = ("on", "waiting", "denied", "absent", "off")

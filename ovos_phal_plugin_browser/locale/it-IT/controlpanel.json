@@ -35,5 +35,10 @@
  "browserdevice.cp.sleep_in_dark": "Riposare quando la stanza è buia",
  "browserdevice.cp.sleep_in_dark.hint": "Dopo mezzo minuto di buio.",
  "browserdevice.cp.look_to_talk": "Guarda e parla",
- "browserdevice.cp.look_to_talk.hint": "Chi arriva e guarda dritto lo schermo viene ascoltato senza parola di attivazione, una volta per visita."
+ "browserdevice.cp.look_to_talk.hint": "Chi arriva e guarda dritto lo schermo viene ascoltato senza parola di attivazione, una volta per visita.",
+ "browserdevice.s.midi": "Tastiere MIDI",
+ "browserdevice.s.midi.hint": "Una tastiera o uno strumento collegato via USB o Bluetooth: ciò che suoni va a OVOS (l'insegnante di musica sente esattamente quali tasti). Il browser chiede prima; non in Safari.",
+ "browserdevice.midi": "MIDI",
+ "browserdevice.midi.thru": "Suonalo sul dispositivo",
+ "browserdevice.midi.thru.hint": "Ciò che suoni sulla tastiera esce anche dal dispositivo, per una tastiera senza suono proprio."
 }
