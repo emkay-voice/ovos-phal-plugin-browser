@@ -26,5 +26,14 @@
  "browserdevice.sound.intro": "Hvilken mikrofon og højttaler enheden bruger, blandt dem browseren ser. Valget gemmes i browseren på enheden. Navnene vises, når mikrofonen er tilladt dér.",
  "browserdevice.mic": "Mikrofon",
  "browserdevice.speaker": "Højttaler",
- "browserdevice.speaker.hint": "Ikke alle browsere kan vælge højttaler; så er det enhedens standard."
+ "browserdevice.speaker.hint": "Ikke alle browsere kan vælge højttaler; så er det enhedens standard.",
+ "browserdevice.s.camera_presence": "Kamera: om nogen er der",
+ "browserdevice.s.camera_presence.hint": "Om nogen er der og kigger på skærmen, ud fra et lille billede i lav opløsning. Intet forlader enheden, og intet billede gemmes. Browseren spørger om kameraet.",
+ "browserdevice.cp": "Når kameraet ser nogen",
+ "browserdevice.cp.sleep_after": "Skærmen går i dvale efter (minutter uden et ansigt)",
+ "browserdevice.cp.sleep_after.hint": "0 = aldrig. Et tryk, et ansigt, wake word eller at assistenten taler vækker den.",
+ "browserdevice.cp.sleep_in_dark": "Gå i dvale, når der er mørkt i rummet",
+ "browserdevice.cp.sleep_in_dark.hint": "Efter et halvt minuts mørke.",
+ "browserdevice.cp.look_to_talk": "Kig og tal",
+ "browserdevice.cp.look_to_talk.hint": "Den, der kommer og kigger direkte på skærmen, bliver lyttet til uden wake word – én gang pr. besøg."
 }

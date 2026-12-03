@@ -26,5 +26,14 @@
  "browserdevice.sound.intro": "Welke microfoon en luidspreker het apparaat gebruikt, van de apparaten die de browser ziet. De keuze wordt in de browser op het apparaat bewaard. De namen verschijnen zodra de microfoon daar is toegestaan.",
  "browserdevice.mic": "Microfoon",
  "browserdevice.speaker": "Luidspreker",
- "browserdevice.speaker.hint": "Niet elke browser kan de luidspreker kiezen; dan is het de standaard van het apparaat."
+ "browserdevice.speaker.hint": "Niet elke browser kan de luidspreker kiezen; dan is het de standaard van het apparaat.",
+ "browserdevice.s.camera_presence": "Camera: of er iemand is",
+ "browserdevice.s.camera_presence.hint": "Of er iemand is en naar het scherm kijkt, aan de hand van een piepklein beeld in lage resolutie. Niets verlaat het apparaat en er wordt geen beeld bewaard. De browser vraagt om de camera.",
+ "browserdevice.cp": "Als de camera iemand ziet",
+ "browserdevice.cp.sleep_after": "Scherm sluimert na (minuten zonder gezicht)",
+ "browserdevice.cp.sleep_after.hint": "0 = nooit. Een tik, een gezicht, het wekwoord of de assistent die spreekt maakt het wakker.",
+ "browserdevice.cp.sleep_in_dark": "Sluimeren als het donker is in de kamer",
+ "browserdevice.cp.sleep_in_dark.hint": "Na een halve minuut donker.",
+ "browserdevice.cp.look_to_talk": "Kijk en praat",
+ "browserdevice.cp.look_to_talk.hint": "Wie komt en recht naar het scherm kijkt, wordt gehoord zonder wekwoord – één keer per bezoek."
 }

@@ -26,5 +26,14 @@
  "browserdevice.sound.intro": "Gailuak zein mikrofono eta bozgorailu erabiltzen dituen, nabigatzaileak ikusten dituenetatik. Aukera gailuko nabigatzailean gordetzen da. Izenak mikrofonoa baimendu ondoren agertzen dira.",
  "browserdevice.mic": "Mikrofonoa",
  "browserdevice.speaker": "Bozgorailua",
- "browserdevice.speaker.hint": "Nabigatzaile guztiek ezin dute bozgorailua aukeratu; orduan gailuaren lehenetsia da."
+ "browserdevice.speaker.hint": "Nabigatzaile guztiek ezin dute bozgorailua aukeratu; orduan gailuaren lehenetsia da.",
+ "browserdevice.s.camera_presence": "Kamera: norbait dagoen",
+ "browserdevice.s.camera_presence.hint": "Norbait dagoen eta pantailari begiratzen dion, bereizmen txikiko irudi txiki batetik. Ezer ez da gailutik ateratzen eta ez da irudirik gordetzen. Nabigatzaileak kamera eskatzen du.",
+ "browserdevice.cp": "Kamerak norbait ikusten duenean",
+ "browserdevice.cp.sleep_after": "Pantaila lokartzen da (aurpegirik gabeko minutuak) ondoren",
+ "browserdevice.cp.sleep_after.hint": "0 = inoiz ez. Ukitu batek, aurpegi batek, esnatze-hitzak edo laguntzaileak hitz egiteak esnatzen du.",
+ "browserdevice.cp.sleep_in_dark": "Lokartu gela ilun dagoenean",
+ "browserdevice.cp.sleep_in_dark.hint": "Minutu erdiko iluntasunaren ondoren.",
+ "browserdevice.cp.look_to_talk": "Begiratu eta hitz egin",
+ "browserdevice.cp.look_to_talk.hint": "Etorri eta pantailari zuzenean begiratzen dionari esnatze-hitzik gabe entzuten zaio, bisita bakoitzeko behin."
 }

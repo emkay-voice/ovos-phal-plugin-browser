@@ -26,5 +26,14 @@
  "browserdevice.sound.intro": "Which microphone and speaker the device uses, of those the browser sees. The choice is kept in the browser on the device. The names show once the microphone has been allowed there.",
  "browserdevice.mic": "Microphone",
  "browserdevice.speaker": "Speaker",
- "browserdevice.speaker.hint": "Not every browser can choose the speaker; then it is the device's default."
+ "browserdevice.speaker.hint": "Not every browser can choose the speaker; then it is the device's default.",
+ "browserdevice.s.camera_presence": "Camera: someone there",
+ "browserdevice.s.camera_presence.hint": "Whether someone is there and looks at the screen, from a tiny, low-resolution picture. Nothing leaves the device and no picture is kept. The browser asks for the camera.",
+ "browserdevice.cp": "When the camera sees someone",
+ "browserdevice.cp.sleep_after": "Screen dozes after (minutes without a face)",
+ "browserdevice.cp.sleep_after.hint": "0 = never. A tap, a face, the wake word or the assistant speaking wakes it.",
+ "browserdevice.cp.sleep_in_dark": "Doze when the room is dark",
+ "browserdevice.cp.sleep_in_dark.hint": "After half a minute of darkness.",
+ "browserdevice.cp.look_to_talk": "Look and talk",
+ "browserdevice.cp.look_to_talk.hint": "Someone who comes and looks straight at the screen gets it listening, no wake word needed – once a visit."
 }

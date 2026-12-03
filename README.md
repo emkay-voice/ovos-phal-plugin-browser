@@ -74,6 +74,7 @@ has a switch for each):
 | `presence` | `presence_user_active`, `presence_screen_locked` (Idle Detection, Chrome) | yes |
 | `mic_level` | `microphone_level` (dBFS, every 5 s) | yes, for the microphone |
 | `motion` | `acceleration_magnitude`, `rotation_magnitude`, `magnetic_field_magnitude` | on iOS (and there also for moving/still, position and compass) |
+| `camera_presence` | `camera_person`, `camera_looking`, `camera_light` (binary sensors) | yes, for the camera |
 
 Off means off: the page never touches a sensor that is off, so the browser never asks.
 Turned on, the browser asks on the device. A browser only asks after a tap, so a sensor
@@ -82,6 +83,27 @@ turned on from somewhere else (another control panel, Home Assistant) waits, wit
 in this browser, `off`) is answered on `ovos.browser-device.status`. The page is asked
 with `{"request": "sensors", "on": {sensor: bool}}` at the start and whenever the setting
 changes, and reports `sensor_state` events back.
+
+### Someone there: the camera
+
+`camera_presence` watches, at a very low resolution, whether someone is there
+(#8). The page looks at a tiny grey copy of the picture for movement and
+darkness, and only after movement at a small frame for faces (on Emkay with
+OpenCV's YuNet, 227 KB, in a worker of its own), so older phones and tablets
+manage it. Nothing leaves the device and no picture is kept. With it:
+
+- the screen dozes when no face has been seen for `sleep_after` minutes
+  (0 never), or after half a minute of darkness when `sleep_in_dark`; a face,
+  a tap, the wake word or the assistant speaking wakes it;
+- with `look_to_talk`, someone who comes and looks straight at the screen gets
+  it listening, no wake word needed – once a visit, so reading a skill's page
+  doesn't keep starting it.
+
+Set in `PHAL.ovos-phal-plugin-browser.camera_presence` (the control panel's
+page has a section for it) and sent to the page with the sensors:
+`{"request": "sensors", "on": {...}, "camera_presence": {"sleep_after": 2,
+"sleep_in_dark": true, "look_to_talk": true}}`. Movement alone (a TV, a
+curtain, the cat) keeps nothing awake; it only makes the page look for a face.
 
 ## License
 

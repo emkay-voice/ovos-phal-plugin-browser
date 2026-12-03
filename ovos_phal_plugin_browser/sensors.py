@@ -10,6 +10,14 @@ unless turned on in ``PHAL.ovos-phal-plugin-browser.sensors``:
 - ``mic_level``: how loud the room is, in dBFS (the microphone)
 - ``motion``: acceleration, rotation and the magnetic field (Generic Sensors;
   on iOS also the permission the moving/still and position sensors need)
+- ``camera_presence``: someone there, seen by the camera (#8). The screen
+  dozes when no face has been seen for a while or the room is dark, wakes
+  when a face shows up, and someone who comes and looks straight at the
+  assistant gets it listening, no wake word needed (once a visit). Reported
+  as ``camera_person``, ``camera_looking`` and ``camera_light``. How it
+  behaves is ``PHAL.ovos-phal-plugin-browser.camera_presence``:
+  ``sleep_after`` (minutes without a face, 0 never), ``sleep_in_dark`` and
+  ``look_to_talk``. Nothing leaves the device.
 
 Off means off: the page never touches a sensor that is off, so the browser
 never asks for it. Turned on, the page opens it, and the browser asks on the
@@ -23,7 +31,9 @@ panel's page asks for them with ``ovos.browser-device.status``.
 """
 from ovos_config import Configuration
 
-SENSORS = ("position", "presence", "mic_level", "motion")
+SENSORS = ("position", "presence", "mic_level", "motion", "camera_presence")
+#: how the camera presence behaves, unless the settings say otherwise
+CAMERA_PRESENCE = {"sleep_after": 2, "sleep_in_dark": True, "look_to_talk": True}
 STATES = ("on", "waiting", "denied", "absent", "off")
 BUS = "ovos.browser-device."
 
@@ -57,14 +67,30 @@ class SensorsMixin:
         raw = section.get("sensors") or {}
         return {name: bool(raw.get(name, False)) for name in SENSORS}
 
+    @staticmethod
+    def camera_presence_options() -> dict:
+        """How the camera presence behaves, from mycroft.conf over the defaults."""
+        section = (Configuration().get("PHAL", {}).get("ovos-phal-plugin-browser") or {})
+        raw = section.get("camera_presence") or {}
+        opts = dict(CAMERA_PRESENCE)
+        try:
+            opts["sleep_after"] = max(0, float(raw.get("sleep_after", opts["sleep_after"])))
+        except (TypeError, ValueError):
+            pass
+        for key in ("sleep_in_dark", "look_to_talk"):
+            if key in raw:
+                opts[key] = bool(raw[key])
+        return opts
+
     def send_sensors(self, message=None):
-        """Tell the page which sensors to have on."""
+        """Tell the page which sensors to have on, and how the camera presence behaves."""
         wanted = self.wanted_sensors()
-        self._sent_sensors = wanted
-        self._post({"request": "sensors", "on": wanted})
+        options = self.camera_presence_options()
+        self._sent_sensors = (wanted, options)
+        self._post({"request": "sensors", "on": wanted, "camera_presence": options})
 
     def _on_config_changed(self, message=None):
-        if self.wanted_sensors() != self._sent_sensors:
+        if (self.wanted_sensors(), self.camera_presence_options()) != self._sent_sensors:
             self.send_sensors()
 
     def on_sensor_state(self, name: str, state: str):
