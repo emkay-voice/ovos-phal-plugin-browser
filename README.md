@@ -1,4 +1,4 @@
-# ovos-phal-plugin-browser
+# <img src='icon.png' card_color='#000000' width='50' height='50' style='vertical-align:bottom'/> ovos-phal-plugin-browser
 
 An [OpenVoiceOS](https://openvoiceos.org) PHAL plugin whose hardware is a
 **browser tab**: volume, location, power, connectivity, sensors and the

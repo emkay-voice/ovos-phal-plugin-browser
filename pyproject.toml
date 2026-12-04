@@ -30,6 +30,7 @@ dependencies = [
 Homepage = "https://github.com/emkay-voice/ovos-phal-plugin-browser"
 Issues = "https://github.com/emkay-voice/ovos-phal-plugin-browser/issues"
 Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-phal-plugin-browser/main/icon.png"
 
 [project.entry-points."opm.phal"]
 ovos-phal-plugin-browser = "ovos_phal_plugin_browser:BrowserPHAL"
