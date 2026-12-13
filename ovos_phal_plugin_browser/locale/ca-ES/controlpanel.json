@@ -40,5 +40,6 @@
  "browserdevice.s.midi.hint": "Un teclat o instrument connectat per USB o Bluetooth: el que toques arriba a OVOS (el professor de música sent exactament quines tecles). El navegador pregunta primer; no a Safari.",
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Fes-ho sonar al dispositiu",
- "browserdevice.midi.thru.hint": "El que toques al teclat també sona al dispositiu, per a un teclat sense so propi."
+ "browserdevice.midi.thru.hint": "El que toques al teclat també sona al dispositiu, per a un teclat sense so propi.",
+ "browserdevice.state.absent_chrome": "No en aquest navegador – Chrome o Edge sí"
 }

@@ -40,5 +40,6 @@
  "browserdevice.s.midi.hint": "Un clavier ou un instrument branché en USB ou Bluetooth : ce que tu joues va à OVOS (le professeur de musique entend exactement quelles touches). Le navigateur demande d'abord ; pas dans Safari.",
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Le faire sonner sur l'appareil",
- "browserdevice.midi.thru.hint": "Ce que tu joues au clavier sonne aussi sur l'appareil, pour un clavier sans son propre."
+ "browserdevice.midi.thru.hint": "Ce que tu joues au clavier sonne aussi sur l'appareil, pour un clavier sans son propre.",
+ "browserdevice.state.absent_chrome": "Pas dans ce navigateur – Chrome ou Edge le peuvent"
 }

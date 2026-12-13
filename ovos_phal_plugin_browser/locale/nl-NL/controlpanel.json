@@ -40,5 +40,6 @@
  "browserdevice.s.midi.hint": "Een keyboard of instrument aangesloten via USB of Bluetooth: wat je speelt gaat naar OVOS (de muziekleraar hoort precies welke toetsen). De browser vraagt het eerst; niet in Safari.",
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Op het apparaat laten klinken",
- "browserdevice.midi.thru.hint": "Wat je op het keyboard speelt, klinkt ook uit het apparaat - voor een keyboard zonder eigen geluid."
+ "browserdevice.midi.thru.hint": "Wat je op het keyboard speelt, klinkt ook uit het apparaat - voor een keyboard zonder eigen geluid.",
+ "browserdevice.state.absent_chrome": "Niet in deze browser – Chrome of Edge wel"
 }

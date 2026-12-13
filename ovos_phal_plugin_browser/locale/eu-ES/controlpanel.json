@@ -40,5 +40,6 @@
  "browserdevice.s.midi.hint": "USB edo Bluetooth bidez konektatutako teklatu edo instrumentua: jotzen duzuna OVOSera doa (musika irakasleak zehazki zein tekla entzuten du). Nabigatzaileak lehenengo galdetzen du; ez Safarin.",
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Jo gailuan",
- "browserdevice.midi.thru.hint": "Teklatuan jotzen duzuna gailutik ere entzuten da, soinu propiorik gabeko teklatu baterako."
+ "browserdevice.midi.thru.hint": "Teklatuan jotzen duzuna gailutik ere entzuten da, soinu propiorik gabeko teklatu baterako.",
+ "browserdevice.state.absent_chrome": "Ez nabigatzaile honetan – Chromek edo Edgek bai"
 }

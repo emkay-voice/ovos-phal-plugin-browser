@@ -231,7 +231,7 @@
     },
     {
      "label": "browserdevice.s.presence",
-     "text": "browserdevice.state.absent",
+     "text": "browserdevice.state.absent_chrome",
      "when": "presence_absent"
     },
     {
