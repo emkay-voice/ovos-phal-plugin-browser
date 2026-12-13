@@ -40,5 +40,6 @@
  "browserdevice.s.midi.hint": "Et keyboard eller instrument sat i med USB eller Bluetooth: det du spiller, går til OVOS (musiklæreren hører præcis hvilke tangenter). Browseren spørger først; ikke i Safari.",
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Spil det på enheden",
- "browserdevice.midi.thru.hint": "Det du spiller på keyboardet, lyder også fra enheden - til et keyboard uden egen lyd."
+ "browserdevice.midi.thru.hint": "Det du spiller på keyboardet, lyder også fra enheden - til et keyboard uden egen lyd.",
+ "browserdevice.state.absent_chrome": "Findes ikke i denne browser – Chrome eller Edge kan"
 }

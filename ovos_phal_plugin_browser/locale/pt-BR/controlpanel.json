@@ -40,5 +40,6 @@
  "browserdevice.s.midi.hint": "Um teclado ou instrumento conectado por USB ou Bluetooth: o que você toca vai para o OVOS (o professor de música ouve exatamente quais teclas). O navegador pergunta antes; não no Safari.",
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Tocar no dispositivo",
- "browserdevice.midi.thru.hint": "O que você toca no teclado também soa no dispositivo, para um teclado sem som próprio."
+ "browserdevice.midi.thru.hint": "O que você toca no teclado também soa no dispositivo, para um teclado sem som próprio.",
+ "browserdevice.state.absent_chrome": "Não neste navegador – o Chrome ou o Edge conseguem"
 }
