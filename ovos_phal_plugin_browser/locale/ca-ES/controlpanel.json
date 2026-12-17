@@ -41,5 +41,13 @@
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Fes-ho sonar al dispositiu",
  "browserdevice.midi.thru.hint": "El que toques al teclat també sona al dispositiu, per a un teclat sense so propi.",
- "browserdevice.state.absent_chrome": "No en aquest navegador – Chrome o Edge sí"
+ "browserdevice.state.absent_chrome": "No en aquest navegador – Chrome o Edge sí",
+ "browserdevice.screen": "Pantalla",
+ "browserdevice.screen.full.on": "Pantalla completa",
+ "browserdevice.screen.full.off": "Surt de la pantalla completa",
+ "browserdevice.screen.awake.on": "Mantén la pantalla encesa",
+ "browserdevice.screen.awake.off": "Deixa que la pantalla s'apagui",
+ "browserdevice.screen.install": "Instal·la com a app",
+ "browserdevice.screen.app": "Com a app",
+ "browserdevice.screen.installed": "Instal·lat"
 }

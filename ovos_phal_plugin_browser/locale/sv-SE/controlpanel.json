@@ -41,5 +41,13 @@
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Spela det på enheten",
  "browserdevice.midi.thru.hint": "Det du spelar på keyboardet hörs också från enheten - för ett keyboard utan eget ljud.",
- "browserdevice.state.absent_chrome": "Finns inte i den här webbläsaren – Chrome eller Edge kan"
+ "browserdevice.state.absent_chrome": "Finns inte i den här webbläsaren – Chrome eller Edge kan",
+ "browserdevice.screen": "Skärm",
+ "browserdevice.screen.full.on": "Helskärm",
+ "browserdevice.screen.full.off": "Lämna helskärm",
+ "browserdevice.screen.awake.on": "Håll skärmen tänd",
+ "browserdevice.screen.awake.off": "Låt skärmen släckas",
+ "browserdevice.screen.install": "Installera som app",
+ "browserdevice.screen.app": "Som app",
+ "browserdevice.screen.installed": "Installerad"
 }

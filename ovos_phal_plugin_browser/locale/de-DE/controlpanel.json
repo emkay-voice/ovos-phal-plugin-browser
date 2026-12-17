@@ -41,5 +41,13 @@
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Auf dem Gerät spielen",
  "browserdevice.midi.thru.hint": "Was du auf dem Keyboard spielst, klingt auch aus dem Gerät - für ein Keyboard ohne eigenen Klang.",
- "browserdevice.state.absent_chrome": "Nicht in diesem Browser – Chrome oder Edge können es"
+ "browserdevice.state.absent_chrome": "Nicht in diesem Browser – Chrome oder Edge können es",
+ "browserdevice.screen": "Bildschirm",
+ "browserdevice.screen.full.on": "Vollbild",
+ "browserdevice.screen.full.off": "Vollbild verlassen",
+ "browserdevice.screen.awake.on": "Bildschirm anlassen",
+ "browserdevice.screen.awake.off": "Bildschirm ausgehen lassen",
+ "browserdevice.screen.install": "Als App installieren",
+ "browserdevice.screen.app": "Als App",
+ "browserdevice.screen.installed": "Installiert"
 }

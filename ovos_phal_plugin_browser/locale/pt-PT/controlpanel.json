@@ -41,5 +41,13 @@
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Tocar no dispositivo",
  "browserdevice.midi.thru.hint": "O que tocas no teclado também soa no dispositivo, para um teclado sem som próprio.",
- "browserdevice.state.absent_chrome": "Não neste navegador – o Chrome ou o Edge conseguem"
+ "browserdevice.state.absent_chrome": "Não neste navegador – o Chrome ou o Edge conseguem",
+ "browserdevice.screen": "Ecrã",
+ "browserdevice.screen.full.on": "Ecrã inteiro",
+ "browserdevice.screen.full.off": "Sair do ecrã inteiro",
+ "browserdevice.screen.awake.on": "Manter o ecrã ligado",
+ "browserdevice.screen.awake.off": "Deixar o ecrã desligar",
+ "browserdevice.screen.install": "Instalar como app",
+ "browserdevice.screen.app": "Como app",
+ "browserdevice.screen.installed": "Instalado"
 }

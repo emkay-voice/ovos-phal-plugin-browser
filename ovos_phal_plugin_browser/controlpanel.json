@@ -78,6 +78,63 @@
    ]
   },
   {
+   "type": "status",
+   "heading": "browserdevice.screen",
+   "query": "ovos.browser-device.kiosk.status",
+   "refresh": 5,
+   "rows": [
+    {
+     "label": "browserdevice.screen.app",
+     "text": "browserdevice.screen.installed",
+     "when": "installed"
+    }
+   ],
+   "actions": [
+    {
+     "label": "browserdevice.screen.full.on",
+     "send": "ovos.browser-device.kiosk.fullscreen",
+     "data": {
+      "enabled": true
+     },
+     "privileged": false,
+     "when": "can_fullscreen"
+    },
+    {
+     "label": "browserdevice.screen.full.off",
+     "send": "ovos.browser-device.kiosk.fullscreen",
+     "data": {
+      "enabled": false
+     },
+     "privileged": false,
+     "when": "fullscreen"
+    },
+    {
+     "label": "browserdevice.screen.awake.on",
+     "send": "ovos.browser-device.kiosk.keep_awake",
+     "data": {
+      "enabled": true
+     },
+     "privileged": false,
+     "when": "can_keep_awake"
+    },
+    {
+     "label": "browserdevice.screen.awake.off",
+     "send": "ovos.browser-device.kiosk.keep_awake",
+     "data": {
+      "enabled": false
+     },
+     "privileged": false,
+     "when": "keep_awake"
+    },
+    {
+     "label": "browserdevice.screen.install",
+     "send": "ovos.browser-device.kiosk.install",
+     "privileged": false,
+     "when": "can_install"
+    }
+   ]
+  },
+  {
    "type": "text",
    "text": "browserdevice.sensors.intro"
   },

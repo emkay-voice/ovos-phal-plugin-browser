@@ -41,5 +41,13 @@
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Jo gailuan",
  "browserdevice.midi.thru.hint": "Teklatuan jotzen duzuna gailutik ere entzuten da, soinu propiorik gabeko teklatu baterako.",
- "browserdevice.state.absent_chrome": "Ez nabigatzaile honetan – Chromek edo Edgek bai"
+ "browserdevice.state.absent_chrome": "Ez nabigatzaile honetan – Chromek edo Edgek bai",
+ "browserdevice.screen": "Pantaila",
+ "browserdevice.screen.full.on": "Pantaila osoa",
+ "browserdevice.screen.full.off": "Irten pantaila osotik",
+ "browserdevice.screen.awake.on": "Mantendu pantaila piztuta",
+ "browserdevice.screen.awake.off": "Utzi pantaila itzaltzen",
+ "browserdevice.screen.install": "Instalatu aplikazio gisa",
+ "browserdevice.screen.app": "Aplikazio gisa",
+ "browserdevice.screen.installed": "Instalatuta"
 }
