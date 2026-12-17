@@ -41,5 +41,13 @@
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Op het apparaat laten klinken",
  "browserdevice.midi.thru.hint": "Wat je op het keyboard speelt, klinkt ook uit het apparaat - voor een keyboard zonder eigen geluid.",
- "browserdevice.state.absent_chrome": "Niet in deze browser – Chrome of Edge wel"
+ "browserdevice.state.absent_chrome": "Niet in deze browser – Chrome of Edge wel",
+ "browserdevice.screen": "Scherm",
+ "browserdevice.screen.full.on": "Volledig scherm",
+ "browserdevice.screen.full.off": "Volledig scherm verlaten",
+ "browserdevice.screen.awake.on": "Scherm aan laten",
+ "browserdevice.screen.awake.off": "Scherm laten slapen",
+ "browserdevice.screen.install": "Installeren als app",
+ "browserdevice.screen.app": "Als app",
+ "browserdevice.screen.installed": "Geïnstalleerd"
 }

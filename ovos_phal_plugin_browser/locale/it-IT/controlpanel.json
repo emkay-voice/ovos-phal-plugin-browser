@@ -41,5 +41,13 @@
  "browserdevice.midi": "MIDI",
  "browserdevice.midi.thru": "Suonalo sul dispositivo",
  "browserdevice.midi.thru.hint": "Ciò che suoni sulla tastiera esce anche dal dispositivo, per una tastiera senza suono proprio.",
- "browserdevice.state.absent_chrome": "Non in questo browser – Chrome o Edge sì"
+ "browserdevice.state.absent_chrome": "Non in questo browser – Chrome o Edge sì",
+ "browserdevice.screen": "Schermo",
+ "browserdevice.screen.full.on": "Schermo intero",
+ "browserdevice.screen.full.off": "Esci dallo schermo intero",
+ "browserdevice.screen.awake.on": "Tieni lo schermo acceso",
+ "browserdevice.screen.awake.off": "Lascia spegnere lo schermo",
+ "browserdevice.screen.install": "Installa come app",
+ "browserdevice.screen.app": "Come app",
+ "browserdevice.screen.installed": "Installato"
 }
