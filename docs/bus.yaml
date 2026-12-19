@@ -1,0 +1,80 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  configuration.updated:
+    when: write the assistant layer and tell OVOS, as ipgeo does
+  enclosure.notify.no_internet:
+    when: emit what connectivity-events emits when the state changes
+  mycroft.audio.play_sound:
+    when: set the level (0..100), clamped, as the alsa plugin does
+    data: '{uri}'
+  mycroft.internet.connected:
+    when: emit what connectivity-events emits when the state changes
+  mycroft.internet.disconnected:
+    when: emit what connectivity-events emits when the state changes
+  mycroft.internet.state:
+    when: emit what connectivity-events emits when the state changes
+    data: '{state}'
+  mycroft.network.connected:
+    when: emit what connectivity-events emits when the state changes
+  mycroft.network.disconnected:
+    when: emit what connectivity-events emits when the state changes
+  mycroft.network.state:
+    when: emit what connectivity-events emits when the state changes
+    data: '{state}'
+  mycroft.volume.get:
+    when: set the level (0..100), clamped, as the alsa plugin does
+  mycroft.volume.get.response:
+    when: answers mycroft.volume.get
+    data: '{muted, percent}'
+  ovos.PHAL.internet_check.response:
+    when: answers ovos.PHAL.internet_check
+    data: '{internet_connected, network_connected}'
+  ovos.local_only.changed:
+    when: switch; returns the status
+  ovos.local_only.response:
+    when: answers ovos.local_only
+  ovos.local_only.status.response:
+    when: answers ovos.local_only.status
+  ovos.midi.events:
+    when: plays what the MIDI keyboard played on Emkay's own synth (midi_thru)
+    data: '{events, source}'
+  ovos.midi.input:
+    when: a key on a MIDI keyboard plugged into the device was played (as ovos-phal-plugin-midi sends it)
+  ovos.phal.binary_sensor:
+    when: emit one reading, when it differs from the last one sent
+    data: '{attributes, device_name, name, sensor_id, state}'
+  ovos.phal.camera.pong:
+    when: 'A change the page saw: "online", "sensor" or "picture"'
+  ovos.phal.sensor:
+    when: emit one reading, when it differs from the last one sent
+    data: '{attributes, device_name, name, sensor_id, state}'
+  ovos.phal.sensor.get.response:
+    when: answers ovos.phal.sensor.get
+    data: '{sensors}'
+  system.configure.language.complete:
+    when: the language was changed (as ovos-PHAL-plugin-system)
+    data: '{lang}'
+  system.factory.reset.complete:
+    when: the factory reset is done – the page offers setup again
+  system.factory.reset.phal:
+    when: asks the registered PHAL plugins to do their reset step
+  system.factory.reset.ping:
+    when: asks PHAL plugins with a reset step to register for a factory reset
+  system.factory.reset.start:
+    when: a factory reset starts (as ovos-PHAL-plugin-system)
+  system.mycroft.service.restart.start:
+    when: '"restart the services" starts – the page reloads'
+  system.reboot:
+    when: restarts after a factory reset (the page reloads)
+  system.reboot.start:
+    when: a restart starts – the page reloads
+  system.shutdown.start:
+    when: a shutdown starts – the page goes dark until tapped
+  system.ssh.status.response:
+    when: answers system.ssh.status
+    data: '{enabled}'
+listens:
+  system.factory.reset.phal.complete:
+    does: a PHAL plugin finished its reset step
