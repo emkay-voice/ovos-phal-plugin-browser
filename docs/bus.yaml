@@ -3,28 +3,28 @@
 
 emits:
   configuration.updated:
-    when: write the assistant layer and tell OVOS, as ipgeo does
+    when: the location changed – written to the assistant's configuration layer (as ovos-phal-plugin-ipgeo)
   enclosure.notify.no_internet:
-    when: emit what connectivity-events emits when the state changes
+    when: the internet went away (as ovos-PHAL-plugin-connectivity-events)
   mycroft.audio.play_sound:
-    when: set the level (0..100), clamped, as the alsa plugin does
+    when: plays the volume sound when the volume is changed (as ovos-PHAL-plugin-alsa)
     data: '{uri}'
   mycroft.internet.connected:
-    when: emit what connectivity-events emits when the state changes
+    when: the internet came back (as ovos-PHAL-plugin-connectivity-events)
   mycroft.internet.disconnected:
-    when: emit what connectivity-events emits when the state changes
+    when: the internet went away (as ovos-PHAL-plugin-connectivity-events)
   mycroft.internet.state:
-    when: emit what connectivity-events emits when the state changes
+    when: the internet's state (as ovos-PHAL-plugin-connectivity-events)
     data: '{state}'
   mycroft.network.connected:
-    when: emit what connectivity-events emits when the state changes
+    when: the network came back (as ovos-PHAL-plugin-connectivity-events)
   mycroft.network.disconnected:
-    when: emit what connectivity-events emits when the state changes
+    when: the network went away (as ovos-PHAL-plugin-connectivity-events)
   mycroft.network.state:
-    when: emit what connectivity-events emits when the state changes
+    when: the network's state (as ovos-PHAL-plugin-connectivity-events)
     data: '{state}'
   mycroft.volume.get:
-    when: set the level (0..100), clamped, as the alsa plugin does
+    when: the volume after it changed (as ovos-PHAL-plugin-alsa)
   mycroft.volume.get.response:
     when: answers mycroft.volume.get
     data: '{muted, percent}'
@@ -32,7 +32,7 @@ emits:
     when: answers ovos.PHAL.internet_check
     data: '{internet_connected, network_connected}'
   ovos.local_only.changed:
-    when: switch; returns the status
+    when: local only was turned on or off
   ovos.local_only.response:
     when: answers ovos.local_only
   ovos.local_only.status.response:
@@ -43,12 +43,12 @@ emits:
   ovos.midi.input:
     when: a key on a MIDI keyboard plugged into the device was played (as ovos-phal-plugin-midi sends it)
   ovos.phal.binary_sensor:
-    when: emit one reading, when it differs from the last one sent
+    when: an on/off sensor changed (as ovos-PHAL-sensors)
     data: '{attributes, device_name, name, sensor_id, state}'
   ovos.phal.camera.pong:
-    when: 'A change the page saw: "online", "sensor" or "picture"'
+    when: answers the camera ping – the browser's camera is there
   ovos.phal.sensor:
-    when: emit one reading, when it differs from the last one sent
+    when: a sensor reading changed (as ovos-PHAL-sensors)
     data: '{attributes, device_name, name, sensor_id, state}'
   ovos.phal.sensor.get.response:
     when: answers ovos.phal.sensor.get
