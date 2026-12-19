@@ -41,7 +41,8 @@ emits:
     when: plays what the MIDI keyboard played on Emkay's own synth (midi_thru)
     data: '{events, source}'
   ovos.midi.input:
-    when: a key on a MIDI keyboard plugged into the device was played (as ovos-phal-plugin-midi sends it)
+    when: a key on a MIDI keyboard plugged into the device was played (as ovos-phal-plugin-midi sends
+      it)
   ovos.phal.binary_sensor:
     when: an on/off sensor changed (as ovos-PHAL-sensors)
     data: '{attributes, device_name, name, sensor_id, state}'
@@ -78,3 +79,100 @@ emits:
 listens:
   system.factory.reset.phal.complete:
     does: a PHAL plugin finished its reset step
+  configuration.patch:
+    does: "a settings change on the bus (the control panel, Home Assistant): the page is told which sensors to have on"
+  configuration.updated:
+    does: "the settings file changed: the page is told which sensors to have on"
+  mycroft.volume.decrease:
+    does: "turns the page's volume down a step"
+  mycroft.volume.get:
+    does: "answers with the page's volume and whether it is muted"
+  mycroft.volume.increase:
+    does: "turns the page's volume up a step"
+  mycroft.volume.mute:
+    does: "mutes the page"
+  mycroft.volume.mute.toggle:
+    does: "mutes or unmutes the page"
+  mycroft.volume.set:
+    does: "sets the page's volume"
+  mycroft.volume.unmute:
+    does: "unmutes the page"
+  ovos.PHAL.internet_check:
+    does: ovos-PHAL-plugin-connectivity-events; reports navigator.onLine and its changes
+  ovos.attention:
+    does: "hands the request to the page, which shows a notification, a badge or comes to the front, and answers itself"
+  ovos.attention.clear:
+    does: "the page takes back the notification of that id"
+  ovos.attention.status:
+    does: "the page answers whether it may show notifications, has a badge and is visible"
+  ovos.browser-device.kiosk.fullscreen:
+    does: "the control panel's Screen page: full screen on or off, answered by the page"
+  ovos.browser-device.kiosk.install:
+    does: "the control panel's Screen page: install Emkay as an app, answered by the page"
+  ovos.browser-device.kiosk.keep_awake:
+    does: "the control panel's Screen page: keep the screen awake, answered by the page"
+  ovos.browser-device.kiosk.status:
+    does: "the control panel's Screen page: what the screen can do and does, answered by the page"
+  ovos.browser-device.reload:
+    does: "the control panel's Sensors page: tells the page again which sensors to have on"
+  ovos.browser-device.sound:
+    does: "the control panel's Sound page: the speakers and microphones, answered by the page"
+  ovos.browser-device.sound.set:
+    does: "the control panel's Sound page: chooses a speaker or microphone, answered by the page"
+  ovos.browser-device.status:
+    does: "the control panel's Sensors page: answers with each sensor's state (on, waiting, denied …)"
+  ovos.ipgeo.update:
+    does: 'ovos-phal-plugin-ipgeo: fills the *assistant* config layer (below the user layer, so a location
+      the user set always wins); asks the browser''s geolocation (the user is asked first); OVOS'' get_reverse_geolocation
+      turns it into city, country and time zone. Until then, the browser''s time zone'
+  ovos.kiosk.fullscreen:
+    does: "full screen on or off – handed to the page, which answers (needs_tap when the browser wants a tap)"
+  ovos.kiosk.install:
+    does: "install as an app – handed to the page, which answers"
+  ovos.kiosk.keep_awake:
+    does: "keep the screen awake – handed to the page, which answers"
+  ovos.kiosk.status:
+    does: "what the screen can do and does – handed to the page, which answers"
+  ovos.local_only:
+    does: "turns local only on or off (local speech, nothing leaves the device); answers the status"
+  ovos.local_only.status:
+    does: "answers whether local only is on"
+  ovos.phal.camera.close:
+    does: "closes the page's camera"
+  ovos.phal.camera.get:
+    does: ask the page for a frame; on_picture answers the request
+  ovos.phal.camera.open:
+    does: "opens the page's camera"
+  ovos.phal.camera.ping:
+    does: "answers ovos.phal.camera.pong when the page has a camera"
+  ovos.phal.sensor.get:
+    does: 'answers .response with every reading as it is now (sensors: {sensor_id: {state, attributes}};
+      sensor_ids asks for some) – the readings themselves are only sent when they change'
+  ovos.sound.devices:
+    does: "the speakers and microphones – handed to the page, which answers"
+  ovos.sound.devices.set:
+    does: "chooses a speaker or microphone – handed to the page, which answers"
+  system.configure.language:
+    does: "changes the language, as ovos-PHAL-plugin-system does"
+  system.factory.reset:
+    does: "wipes Emkay's cache, data, logs and settings, then reloads, so it starts as on the first day"
+  system.factory.reset.register:
+    does: "a skill that wants to hear before a factory reset"
+  system.mycroft.service.restart:
+    does: "restarting OVOS: the page reloads (every OVOS service is the page)"
+  system.mycroft.service.restart.start:
+    does: "the page reloads"
+  system.reboot:
+    does: "a reboot: the page reloads after saving to disk"
+  system.reboot.start:
+    does: "the page reloads"
+  system.shutdown:
+    does: "a shutdown: the page goes dark; a tap starts it again"
+  system.shutdown.start:
+    does: "the page goes dark"
+  system.ssh.disable:
+    does: "a browser has no SSH: answers that it is off"
+  system.ssh.enable:
+    does: "a browser has no SSH: answers that it is off"
+  system.ssh.status:
+    does: "a browser has no SSH: answers that it is off"
