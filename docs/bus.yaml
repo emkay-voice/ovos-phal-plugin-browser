@@ -141,6 +141,8 @@ listens:
     does: "closes the page's camera"
   ovos.phal.camera.get:
     does: ask the page for a frame; on_picture answers the request
+  ovos.document.print:
+    does: "hands a page a skill made (Bricks' order slip) to the page, which shows a 'Tap to print' button"
   ovos.phal.camera.open:
     does: "opens the page's camera"
   ovos.phal.camera.ping:
