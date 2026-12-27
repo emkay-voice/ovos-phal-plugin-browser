@@ -56,7 +56,7 @@ other hardware can answer the same ones, and the skills work there too.
 
 ## Config
 
-`PHAL.ovos-phal-plugin-browser` in `mycroft.conf`; nothing needs setting. The
+Nothing needs setting. The
 volume is kept in `~/.config/OpenVoiceOS/ovos-phal-plugin-browser.json`.
 
 In the [control panel](https://github.com/OpenVoiceOS/ovos-control-panel) the plugin has a page under Device for `camera` and
@@ -125,6 +125,39 @@ ovos-phal-plugin-midi), for a keyboard with no sound of its own.
 To try it without a keyboard: a virtual one on the computer, e.g. VMPK
 (Virtual MIDI Piano Keyboard), shows up as a MIDI port that the browser sees
 like a real keyboard.
+
+## Without the control panel
+
+The settings are in `~/.config/mycroft/mycroft.conf`, under `PHAL` → `ovos-phal-plugin-browser`:
+
+| Setting | Default | What it does |
+|---|---|---|
+| `camera` | `true` | Let skills use the camera. The browser still asks first |
+| `default_volume` | `75` | The volume to start with, 0–100, the first time only |
+| `midi_thru` | `false` | What you play on a keyboard also sounds from the device |
+| `sensors` | `{}` | The sensors that ask, each on with `true`: `position`, `presence`, `mic_level`, `motion`, `camera_presence` and `midi`, [above](#sensors-that-ask) |
+| `camera_presence` | `{"sleep_after": 2, "sleep_in_dark": true, "look_to_talk": true}` | With that sensor on: minutes without a face before the screen dozes (`0` never), whether it dozes in the dark, and whether looking at it gets it listening |
+| `enabled` | `true` | The plugin itself. `false` turns it off |
+
+For example, a screen that wakes when someone comes, but only listens for the wake word:
+
+```json
+{
+  "PHAL": {
+    "ovos-phal-plugin-browser": {
+      "sensors": {
+        "camera_presence": true
+      },
+      "camera_presence": {
+        "look_to_talk": false
+      }
+    }
+  }
+}
+```
+
+If `mycroft.conf` already has a `PHAL` part, put the plugin's part inside it. Restart OpenVoiceOS
+afterwards.
 
 ## Questions and ideas
 
